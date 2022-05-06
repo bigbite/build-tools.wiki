@@ -1,3 +1,10 @@
+## Available Configs
+
+* `browserlist`
+* `eslint`
+* `postcss`
+* `prettier`
+* `stylelint`
 
 ## Prettier
 You will need to set the prettier config as prettier does not support the ability to assign a config through code. Add the build tools under the `prettier` key to your `package.json`.
