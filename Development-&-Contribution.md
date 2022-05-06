@@ -1,5 +1,3 @@
-
-# Development & Contribution
 We recommend working with [Yalc](https://github.com/wclr/yalc) for local package development. This package allows for local package development in a similar way that `npm/yarn link` works, but [aims to correct a number of issues and pitfalls](https://github.com/yarnpkg/yarn/issues/1761#issuecomment-259706202) that those bring. Here is a basic step-by-step guide for using Yalc for local package development.
 
 1. Install Yalc globally so it can be accessed from anywhere.
