@@ -24,3 +24,31 @@ module.exports = {
   // ...
 };
 ```
+
+## Entrypoint Specific Externals
+In some cases you might want to have specific externals for certain entrypoints if you have multiple within your project. You can do this by providing a callback function within your `externals` and utilising that to check against what external should be allowed to load in.
+
+```js
+module.exports = {
+    externals: [
+        ({ context, request, contextInfo, getResolve }, callback) => {
+            if(!/editor\/.*\.js/.test(request.issuer)) {
+                return callback();
+            }
+​
+            let external = null;
+​
+            switch(contextInfo) {
+                case 'react':
+                    external = 'React';
+                    break;
+                case 'react-dom':
+                    external = 'ReactDOM';
+                    break;
+            }
+​
+            return callback(null, external)
+        }
+    ]
+}
+```
