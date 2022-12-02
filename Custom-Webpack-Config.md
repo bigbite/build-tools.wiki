@@ -29,6 +29,7 @@ module.exports = {
 In some cases you might want to have specific externals for certain entrypoints if you have multiple within your project. You can do this by providing a callback function within your `externals` and utilising that to check against what external should be allowed to load in.
 
 ```js
+// filename: /webpack.config.js
 module.exports = {
     externals: [
         ({ context, request, contextInfo, getResolve }, callback) => {
