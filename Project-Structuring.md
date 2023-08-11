@@ -1,3 +1,5 @@
+> ⛔️ THE WIKI IS NO LONGER USED. PLEASE VIEW THE [`/docs` DIRECTORY](https://github.com/bigbite/build-tools/tree/main/docs) FOR ANY DOCUMENTATION
+
 The Build Tools work on an entrypoint system that not only allows you to define multiple for a single project, but also allows for building multiple projects at the same time. Each project you're attempting to build should have at least one entrypoint and a `package.json` with at least a name and version set. Lets say we have 3 projects, 2 plugins and a theme, spread across a WordPress VIP site, we would have the following directory structure (assuming root is `wp-content`).
 
 ```
