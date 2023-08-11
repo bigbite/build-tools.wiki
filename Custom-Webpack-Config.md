@@ -1,3 +1,5 @@
+> ⛔️ THE WIKI IS NO LONGER USED. PLEASE VIEW THE [`/docs` DIRECTORY](https://github.com/bigbite/build-tools/tree/main/docs) FOR ANY DOCUMENTATION
+
 _⚠️ Make sure you know what you're doing here. You may break the entire build process._
 
 Sometimes the build-tools cannot provide all the tooling required for your project. To enable you to not require complex work arounds it is possible to extend or even replace the entire config. While the latter is not recommend and should be given even more caution than the former, it is possible.
