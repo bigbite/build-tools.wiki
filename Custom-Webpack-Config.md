@@ -1,3 +1,4 @@
+> [!CAUTION]
 > ⛔️ THE WIKI IS NO LONGER USED. PLEASE VIEW THE [`/docs` DIRECTORY](https://github.com/bigbite/build-tools/tree/main/docs) FOR ANY DOCUMENTATION
 
 _⚠️ Make sure you know what you're doing here. You may break the entire build process._
