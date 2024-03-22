@@ -1,3 +1,4 @@
+> [!CAUTION]
 > ⛔️ THE WIKI IS NO LONGER USED. PLEASE VIEW THE [`/docs` DIRECTORY](https://github.com/bigbite/build-tools/tree/main/docs) FOR ANY DOCUMENTATION
 
 We recommend working with [Yalc](https://github.com/wclr/yalc) for local package development. This package allows for local package development in a similar way that `npm/yarn link` works, but [aims to correct a number of issues and pitfalls](https://github.com/yarnpkg/yarn/issues/1761#issuecomment-259706202) that those bring. Here is a basic step-by-step guide for using Yalc for local package development.
