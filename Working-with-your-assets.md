@@ -1,3 +1,4 @@
+> [!CAUTION]
 > ⛔️ THE WIKI IS NO LONGER USED. PLEASE VIEW THE [`/docs` DIRECTORY](https://github.com/bigbite/build-tools/tree/main/docs) FOR ANY DOCUMENTATION
 
 As we're building each project as if it were its own entity, we do not create monolithic assets that cover all projects or an entire site. Instead each project will have those compiled assets within a `dist` directory. This includes both styles and scripts. Each entrypoint for a project becomes its own asset also. If we take the structure example from earlier, if we were to create a production build, we end up with...
